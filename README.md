@@ -6,11 +6,13 @@ A Slack Bot to count number of message sent by a person or a bot in a specific c
 
 ## Features
 
-- **Slack Bot** Integrates into the Slack workspace.
-- **Dual Usage Approach** Can be called using both slash command and app mention.
-- **Socket Mode** Utilises socket mode to maintain persistent connection.
-- **User Token Usage** Uses user token to perfom quick searches.
-- **Threading** Automatically threads message when app is used using app mention.
+1. This can be called using both slash command and app mention.
+2. Uses user's User token to search for messages
+3. Automatically threads message when app is used using app mention.
+4. Can be ran in both socker mode and HTTP URLs mode.
+5. Accepts a specific channel as input and fall backs to the channel in which it is called.
+
+> The bot can't be used in private channels where it does not has access to.
 
 ## Setup
 
